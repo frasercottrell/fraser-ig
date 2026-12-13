@@ -6,7 +6,7 @@ for ads. Model facts from launch coverage, 2026-12-08 (TechCrunch, VentureBeat):
 "crisp packaging typography" (Pixelcut CEO quote), 4K/8K upscaling, layers; Google's own model card lists "blurry
 small text in 1K outputs". No invented numbers, results or client claims. Nothing here says Fraggell has tested it.
 **Deck:** `carousel-studio/decks/nano-banana-3.txt`, photo `studio-kitchen-coffee-set.jpg` (kitchen coffee set, camera in
-the foreground; Fraser's pick 2026-12-13), no extra darkening. Text at y 0.7 (on the counter front) so it stays off the model's face.
+the foreground; Fraser's pick 2026-12-13), no extra darkening. Text centred (y 0.5), per Fraser.
 **Keyword:** none. Soft CTA (follow). No live freebie matches this topic. ⚠️ If Fraser builds one (e.g. his product
 shot prompt), swap the last slide for a keyword and set up the ManyChat trigger first.
 
