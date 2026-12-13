@@ -82,7 +82,7 @@ def parse_deck(text):
             line = raw.rstrip()
             if not line.strip() or line.lstrip().startswith("//"):
                 continue
-            m = re.match(r"^(photo|ad|bw|darken|focus|y|blur)\s*:\s*(.*)$", line.strip(), re.I)
+            m = re.match(r"^(photo|ad|ad_size|bw|darken|focus|y|blur)\s*:\s*(.*)$", line.strip(), re.I)
             if m and not blocks:
                 settings[m.group(1).lower()] = m.group(2).strip()
                 continue
@@ -267,6 +267,7 @@ def find_file(name, deck_dir):
 
 
 AD_MAX = (520, 660)  # an ad screenshot shown small on top of the photo
+AD_MAX_BIG = (960, 1080)  # `ad_size: big`: nearly full slide, room for one line under it
 AD_RADIUS = 28
 AD_GAP = 34          # space between the ad and the text under it
 
@@ -280,6 +281,9 @@ def load_ad(settings, deck_dir):
         print(f"  ! ad not found: {name} (skipped)", file=sys.stderr)
         return None
     ad = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    if str(settings.get("ad_size", "")).strip().lower() == "big":
+        k = min(AD_MAX_BIG[0] / ad.width, AD_MAX_BIG[1] / ad.height)  # scales up as well as down
+        return ad.resize((round(ad.width * k), round(ad.height * k)), Image.LANCZOS)
     ad.thumbnail(AD_MAX, Image.LANCZOS)
     return ad
 

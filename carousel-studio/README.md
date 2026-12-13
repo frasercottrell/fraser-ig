@@ -63,6 +63,7 @@ bw: yes
 |---|---|---|
 | `photo:` | placeholder | file in `carousel-studio/photos/`, or a path relative to the deck |
 | `ad:` | none | an ad screenshot shown small (max 520×660, rounded corners) on top of the photo, centred as one group with the text under it |
+| `ad_size:` | small | `big` shows the `ad:` image nearly full slide (max 960×1080). Keep the text to one `- ` line |
 | `bw:` | no | `yes` makes the photo black and white |
 | `darken:` | 0.18 | 0 to 1. Push up (0.3–0.4) on bright or busy photos |
 | `focus:` | center | crop anchor: `top`, `center`, `bottom`, or 0–1 |
