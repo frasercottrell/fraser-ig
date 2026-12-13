@@ -1,15 +1,34 @@
 // Carousel 10. Nano Banana 3 for product shots. Copy drafted 2026-12-13 from Fraser's brief
 // (fine detail -> product photography for ads). Facts from launch coverage (TechCrunch, VentureBeat, 2026-12-08).
 // Photo: kitchen coffee set, camera in the foreground (Fraser's pick 2026-12-13). Text centred, per Fraser.
-// Example images: Fraser's Smooche shots (sent 2026-12-13), shown big with ad_size: big.
-// ad-smooche-closeup.jpg is NOT used: the logo on it is upside down vs the other three.
+// Example images: Fraser's Smooche shots (sent 2026-12-13), shown big with ad_size: big, on slides 2-4
+// (Fraser: "get to the examples faster").
+// The 4th Smooche shot (single bottle close-up) is NOT used: the logo on it is upside down vs the other three.
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
 ## your next 10 static ads probably don't need a _product shoot_
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
-# Google dropped Nano Banana 3 last week
+ad: ad-smooche-in-hand.jpg
+ad_size: big
+- this isn't from a shoot. it's _Nano Banana 3_
+---
+photo: studio-kitchen-coffee-set.jpg
+darken: 0
+ad: ad-smooche-lineup.jpg
+ad_size: big
+- it stays _your_ product. same label, same shape
+---
+photo: studio-kitchen-coffee-set.jpg
+darken: 0
+ad: ad-smooche-sky.jpg
+ad_size: big
+- lifestyle shots, in-hand shots, before you've booked a _studio_
+---
+photo: studio-kitchen-coffee-set.jpg
+darken: 0
+# Google dropped it last week
 everyone's talking about
 the layers and the 8K...
 ---
@@ -20,28 +39,10 @@ darken: 0
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
-ad: ad-smooche-in-hand.jpg
-ad_size: big
-- the text on the packaging actually comes out _crisp_ now
----
-photo: studio-kitchen-coffee-set.jpg
-darken: 0
-that was always the giveaway
-with AI product shots
-the label went to _mush_
-and the logo came out wrong
----
-photo: studio-kitchen-coffee-set.jpg
-darken: 0
-ad: ad-smooche-lineup.jpg
-ad_size: big
-- now it stays _your_ product. same label, same shape
----
-photo: studio-kitchen-coffee-set.jpg
-darken: 0
-ad: ad-smooche-sky.jpg
-ad_size: big
-- lifestyle shots, in-hand shots, before you've booked a _studio_
+AI product shots used to
+give themselves away
+the label went to mush
+now the text comes out _crisp_
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0

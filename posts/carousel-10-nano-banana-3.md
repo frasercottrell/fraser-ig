@@ -17,15 +17,17 @@ Example images: Fraser's Smooche shots (sent 2026-12-13), shown near full slide 
 out because the logo on it is upside down compared with the other three.
 
 1. your next 10 static ads probably don't need a product shoot
-2. Google dropped Nano Banana 3 last week / everyone's talking about the layers and the 8K...
-3. that's not the bit that matters for your ads / it's the fine detail
-4. [IMAGE: in-hand] the text on the packaging actually comes out crisp now
-5. that was always the giveaway with AI product shots / the label went to mush and the logo came out wrong
-6. [IMAGE: line-up of 4] now it stays your product. same label, same shape
-7. [IMAGE: sky] lifestyle shots, in-hand shots, before you've booked a studio
+2. [IMAGE: in-hand] this isn't from a shoot. it's Nano Banana 3
+3. [IMAGE: line-up of 4] it stays your product. same label, same shape
+4. [IMAGE: sky] lifestyle shots, in-hand shots, before you've booked a studio
+5. Google dropped it last week / everyone's talking about the layers and the 8K...
+6. that's not the bit that matters for your ads / it's the fine detail
+7. AI product shots used to give themselves away / the label went to mush / now the text comes out crisp
 8. one thing though / render at 2K or higher / small text still goes blurry at 1K
 9. it's not going to replace a proper shoot / you can just test 10 statics before you book one
 10. want more AI stuff like this for your ads? / drop me a follow
+
+Order changed 2026-12-13 (Fraser: "get to the examples faster"): images moved up to slides 2-4.
 
 ## Caption
 
