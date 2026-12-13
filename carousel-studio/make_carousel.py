@@ -82,7 +82,7 @@ def parse_deck(text):
             line = raw.rstrip()
             if not line.strip() or line.lstrip().startswith("//"):
                 continue
-            m = re.match(r"^(photo|bw|darken|focus|y|blur)\s*:\s*(.*)$", line.strip(), re.I)
+            m = re.match(r"^(photo|ad|bw|darken|focus|y|blur)\s*:\s*(.*)$", line.strip(), re.I)
             if m and not blocks:
                 settings[m.group(1).lower()] = m.group(2).strip()
                 continue
@@ -95,7 +95,7 @@ def parse_deck(text):
                 blocks.append(("small", s[2:]))
             else:
                 blocks.append(("body", s))
-        if blocks or settings.get("photo"):
+        if blocks or settings.get("photo") or settings.get("ad"):
             slides.append({"settings": settings, "blocks": blocks})
     return slides
 
@@ -259,16 +259,44 @@ def draw_block_text(img, block, top, cx):
             x += wl + space
 
 
+def find_file(name, deck_dir):
+    for cand in (os.path.join(deck_dir, name), os.path.join(HERE, "photos", name), name):
+        if os.path.exists(cand):
+            return cand
+    return None
+
+
+AD_MAX = (520, 660)  # an ad screenshot shown small on top of the photo
+AD_RADIUS = 28
+AD_GAP = 34          # space between the ad and the text under it
+
+
+def load_ad(settings, deck_dir):
+    name = settings.get("ad")
+    if not name:
+        return None
+    path = find_file(name, deck_dir)
+    if path is None:
+        print(f"  ! ad not found: {name} (skipped)", file=sys.stderr)
+        return None
+    ad = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    ad.thumbnail(AD_MAX, Image.LANCZOS)
+    return ad
+
+
+def paste_rounded(img, ad, x, y):
+    s = SS
+    m = Image.new("L", (ad.width * s, ad.height * s), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, ad.width * s - 1, ad.height * s - 1],
+                                        radius=AD_RADIUS * s, fill=255)
+    img.paste(ad, (x, y), m.resize(ad.size, Image.LANCZOS))
+
+
 def background(settings, deck_dir):
     photo = settings.get("photo")
-    path = None
-    if photo:
-        for cand in (os.path.join(deck_dir, photo), os.path.join(HERE, "photos", photo), photo):
-            if os.path.exists(cand):
-                path = cand
-                break
-        if path is None:
-            print(f"  ! photo not found: {photo} (using placeholder)", file=sys.stderr)
+    path = find_file(photo, deck_dir) if photo else None
+    if photo and path is None:
+        print(f"  ! photo not found: {photo} (using placeholder)", file=sys.stderr)
     if path:
         im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
         focus = settings.get("focus", "center").lower()
@@ -291,14 +319,20 @@ def background(settings, deck_dir):
 
 def render_slide(slide, deck_dir):
     img = background(slide["settings"], deck_dir)
+    ad = load_ad(slide["settings"], deck_dir)
     blocks = [layout_block(k, t) for k, t in slide["blocks"]]
+    gaps = [gap_between(a, b) for a, b in zip(blocks, blocks[1:])]
+    text_h = sum(b["h"] for b in blocks) + sum(gaps)
+    # an ad and its caption are centred as one group, ad on top
+    ad_h = ad.height + (AD_GAP if blocks else 0) if ad else 0
+    centre_y = float(slide["settings"].get("y", 0.5)) * H
+    top = round(centre_y - (ad_h + text_h) / 2)
+    cx = W / 2
+    if ad:
+        paste_rounded(img, ad, round(cx - ad.width / 2), top)
+        top += ad_h
     if not blocks:
         return img
-    gaps = [gap_between(a, b) for a, b in zip(blocks, blocks[1:])]
-    total = sum(b["h"] for b in blocks) + sum(gaps)
-    centre_y = float(slide["settings"].get("y", 0.5)) * H
-    top = round(centre_y - total / 2)
-    cx = W / 2
 
     mask = Image.new("L", (W * SS, H * SS), 0)
     tops = []

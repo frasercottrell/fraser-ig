@@ -69,6 +69,9 @@ Every piece of content should sound like Fraser, not like a machine. Two referen
   under a finished carousel. Carousel captions are a different job from reel captions (short, frames
   and drives the swipe, never re-delivers the slides), and getting them confused is the easy mistake.
   Includes the swipe file the standard came from.
+- **[.claude/skills/instagram-carousel/](.claude/skills/instagram-carousel/)** — ⭐ **the** way to make a carousel,
+  start to finish: copy (or Fraser's verbatim), studio photo, deck, render to 1080×1350 PNGs in the blue caption
+  bubble style, caption, save to `posts/`. Just say "make me a carousel about X". Renderer: **[carousel-studio/](carousel-studio/)**.
 
 - **[.claude/skills/competitor-radar/](.claude/skills/competitor-radar/)** — the Competitor Radar: scrape the cohort
   (`radar/cohort.json`) via Apify or HikerAPI, flag reels that beat their own creator's median (`radar/radar.py`),

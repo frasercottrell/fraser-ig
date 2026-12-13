@@ -1,5 +1,8 @@
 # Carousel Studio
 
+The `instagram-carousel` skill (`.claude/skills/instagram-carousel/`) is the full workflow: copy,
+photo, deck, render, caption, save. This file is the renderer's reference.
+
 Renders Instagram carousels in the **blue caption bubble** style (reference:
 [@briarcochran, "How to have an ungodly amount of creativity"](https://www.instagram.com/p/DeZiSoBG0Zf/)):
 a candid behind-the-scenes photo, with white bold text in royal-blue rounded boxes on top. Every line
@@ -17,11 +20,11 @@ Needs Python 3 + Pillow (`pip install pillow`).
 | | |
 |---|---|
 | Box colour | `#08019D` royal blue, sampled from the reference |
-| Text | white, bold, sentence case, centred |
+| Text | white, bold, centred. Fraser's copy is lowercase and casual |
 | Font | Helvetica Neue Bold on a Mac; falls back to the bundled Inter Display Bold everywhere else |
 | Boxes | one rounded box per line, hugging the text, merged into a stepped shape with concave corners |
 | Emphasis | underline **one** key word or phrase per block. Never bold, never colour |
-| Photo | real BTS: cameras, laptops, the team working. Darkened a little so the text reads |
+| Photo | one real studio photo on every slide (Fraser's set: cameras, lights). `darken: 0` unless the text gets lost |
 | Last slide | black and white photo + one big CTA box |
 
 ## Deck format
@@ -59,6 +62,7 @@ bw: yes
 | Setting | Default | What it does |
 |---|---|---|
 | `photo:` | placeholder | file in `carousel-studio/photos/`, or a path relative to the deck |
+| `ad:` | none | an ad screenshot shown small (max 520×660, rounded corners) on top of the photo, centred as one group with the text under it |
 | `bw:` | no | `yes` makes the photo black and white |
 | `darken:` | 0.18 | 0 to 1. Push up (0.3–0.4) on bright or busy photos |
 | `focus:` | center | crop anchor: `top`, `center`, `bottom`, or 0–1 |

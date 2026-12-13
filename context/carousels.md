@@ -748,6 +748,10 @@ Also on the final slide: the follow CTA. "Follow @frasercottrell for more from 1
 
 - **Image + basic readable text.** Lower the photo's exposure so the text reads cleanly. Legibility
   over aesthetics, always.
+- **House look: the blue caption bubble style** (since carousel 06). White bold text in `#08019D`
+  royal-blue rounded boxes, one box per line, centred, one underlined word per slide, over one real
+  studio photo used on every slide. B&W photo on the CTA slide. Made with the `instagram-carousel`
+  skill, which is the only way carousels get built.
 - **Notes-app aesthetic** is the reference. Bite-size, human, unpolished.
 - **Trending audio** — look for the ↑ arrow. Yes, on carousels too.
 - **Max 8–10 slides.** Five is a fine floor.
