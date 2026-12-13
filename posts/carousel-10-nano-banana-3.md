@@ -12,13 +12,17 @@ shot prompt), swap the last slide for a keyword and set up the ManyChat trigger 
 
 ## Slides
 
+Example images: Fraser's Smooche shots (sent 2026-12-13), shown near full slide (`ad_size: big`):
+`ad-smooche-in-hand.jpg`, `ad-smooche-lineup.jpg`, `ad-smooche-sky.jpg`. A 4th (single bottle close-up) was left
+out because the logo on it is upside down compared with the other three.
+
 1. your next 10 static ads probably don't need a product shoot
 2. Google dropped Nano Banana 3 last week / everyone's talking about the layers and the 8K...
-3. that's not the bit that matters for your ads
-4. it's the fine detail / the text on your packaging actually comes out crisp now
+3. that's not the bit that matters for your ads / it's the fine detail
+4. [IMAGE: in-hand] the text on the packaging actually comes out crisp now
 5. that was always the giveaway with AI product shots / the label went to mush and the logo came out wrong
-6. now you give it 1 photo of your product / and it stays your product / same label, same shape, shot after shot
-7. so 1 pack shot turns into / in-hand shots, lifestyle shots, the us vs them static / all before you've booked a studio
+6. [IMAGE: line-up of 4] now it stays your product. same label, same shape
+7. [IMAGE: sky] lifestyle shots, in-hand shots, before you've booked a studio
 8. one thing though / render at 2K or higher / small text still goes blurry at 1K
 9. it's not going to replace a proper shoot / you can just test 10 statics before you book one
 10. want more AI stuff like this for your ads? / drop me a follow
