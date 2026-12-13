@@ -1,0 +1,59 @@
+// Carousel 10. Nano Banana 3 for product shots. Copy drafted 2026-12-13 from Fraser's brief
+// (fine detail -> product photography for ads). Facts from launch coverage (TechCrunch, VentureBeat, 2026-12-08).
+// Photo: Portland Leather shoot, clapperboard + product in the foreground. Text centred.
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+## your next 10 static ads probably don't need a _product shoot_
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+# Google dropped Nano Banana 3 last week
+everyone's talking about
+the layers and the 8K...
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+# that's not the bit that matters for _your ads_
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+# it's the fine detail
+the text on your packaging
+actually comes out _crisp_ now
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+that was always the giveaway
+with AI product shots
+the label went to _mush_
+and the logo came out wrong
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+# now you give it 1 photo of your product
+and it stays _your_ product
+same label, same shape, shot after shot
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+# so 1 pack shot turns into
+in-hand shots, lifestyle shots,
+the us vs them static
+all before you've booked a _studio_
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+# one thing though
+render at 2K or higher
+small text still goes blurry at _1K_
+---
+photo: studio-shoot-clapperboard.jpg
+darken: 0
+it's not going to replace a proper shoot
+you can just test 10 statics
+_before_ you book one
+---
+photo: studio-shoot-clapperboard.jpg
+bw: yes
+want more AI stuff like this for your ads?
+## drop me a follow

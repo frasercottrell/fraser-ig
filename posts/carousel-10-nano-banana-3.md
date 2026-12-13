@@ -1,0 +1,36 @@
+# Carousel 10. "your next 10 static ads probably don't need a product shoot" (Pillar 2, AI)
+
+**Status:** 🟡 DRAFT copy by Claude (2026-12-13), slides rendered. Awaiting Fraser's rewrite pass.
+**Source:** Fraser's brief (2026-12-13): Nano Banana 3 has got good enough at fine detail to do product photography
+for ads. Model facts from launch coverage, 2026-12-08 (TechCrunch, VentureBeat): product consistency across edits,
+"crisp packaging typography" (Pixelcut CEO quote), 4K/8K upscaling, layers; Google's own model card lists "blurry
+small text in 1K outputs". No invented numbers, results or client claims. Nothing here says Fraggell has tested it.
+**Deck:** `carousel-studio/decks/nano-banana-3.txt`, photo `studio-shoot-clapperboard.jpg` (Portland Leather shoot,
+clapperboard and product in the foreground), no extra darkening, text centred.
+**Keyword:** none. Soft CTA (follow). No live freebie matches this topic. ⚠️ If Fraser builds one (e.g. his product
+shot prompt), swap the last slide for a keyword and set up the ManyChat trigger first.
+
+## Slides
+
+1. your next 10 static ads probably don't need a product shoot
+2. Google dropped Nano Banana 3 last week / everyone's talking about the layers and the 8K...
+3. that's not the bit that matters for your ads
+4. it's the fine detail / the text on your packaging actually comes out crisp now
+5. that was always the giveaway with AI product shots / the label went to mush and the logo came out wrong
+6. now you give it 1 photo of your product / and it stays your product / same label, same shape, shot after shot
+7. so 1 pack shot turns into / in-hand shots, lifestyle shots, the us vs them static / all before you've booked a studio
+8. one thing though / render at 2K or higher / small text still goes blurry at 1K
+9. it's not going to replace a proper shoot / you can just test 10 statics before you book one
+10. want more AI stuff like this for your ads? / drop me a follow
+
+## Caption
+
+Your next 10 static ads probably don't need a product shoot.
+
+Swipe all 10 slides before you book another studio day.
+
+Nano Banana 3 came out last week and most of the noise is about the big new features. The bit that matters if you run ads is much smaller than that. If you tried AI product shots before and binned them, it's probably worth another go. Still check every label before anything goes live, it does get stuff wrong.
+
+What product would you try it on first? Tell me in the comments, and follow for more AI stuff like this.
+
+Save this one for the next time you need 10 new statics and there's no shoot booked.
