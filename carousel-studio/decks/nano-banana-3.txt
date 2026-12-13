@@ -1,62 +1,65 @@
 // Carousel 10. Nano Banana 3 for product shots. Copy drafted 2026-12-13 from Fraser's brief
 // (fine detail -> product photography for ads). Facts from launch coverage (TechCrunch, VentureBeat, 2026-12-08).
+// v3 copy (2026-12-13): Fraser said the examples-first order was weaker (he liked info up front) and that the
+// copy sounded like AI. Rewritten plain, one running thought per slide, info on slide 2, first example on slide 3.
 // Photo: kitchen coffee set, camera in the foreground (Fraser's pick 2026-12-13). Text centred, per Fraser.
-// Example images: Fraser's Smooche shots (sent 2026-12-13), shown big with ad_size: big, on slides 2-4
-// (Fraser: "get to the examples faster").
+// Example images: Fraser's Smooche shots, shown big with ad_size: big.
 // The 4th Smooche shot (single bottle close-up) is NOT used: the logo on it is upside down vs the other three.
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
-## your next 10 static ads probably don't need a _product shoot_
+## you probably don't need a product shoot for your next _static ads_
+---
+photo: studio-kitchen-coffee-set.jpg
+darken: 0
+Nano Banana 3 came out last week
+and it's actually really good
+at _product shots_ now
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
 ad: ad-smooche-in-hand.jpg
 ad_size: big
-- this isn't from a shoot. it's _Nano Banana 3_
+- like this is all _AI_
+---
+photo: studio-kitchen-coffee-set.jpg
+darken: 0
+the big thing is the fine detail.
+it used to mess up the text
+on your packaging
+and now it mostly gets it _right_
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
 ad: ad-smooche-lineup.jpg
 ad_size: big
-- it stays _your_ product. same label, same shape
+- zoom in on the _small text_ on these
+---
+photo: studio-kitchen-coffee-set.jpg
+darken: 0
+so you can give it 1 photo
+of your product
+and get a load of _different shots_
+for your statics
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
 ad: ad-smooche-sky.jpg
 ad_size: big
-- lifestyle shots, in-hand shots, before you've booked a _studio_
+- you'd normally need a _shoot_ for something like this
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
-# Google dropped it last week
-everyone's talking about
-the layers and the 8K...
+make sure you render at _2K_ or higher,
+the small text still goes
+a bit blurry at 1K
 ---
 photo: studio-kitchen-coffee-set.jpg
 darken: 0
-# that's not the bit that matters for your ads
-## it's the _fine detail_
----
-photo: studio-kitchen-coffee-set.jpg
-darken: 0
-AI product shots used to
-give themselves away
-the label went to mush
-now the text comes out _crisp_
----
-photo: studio-kitchen-coffee-set.jpg
-darken: 0
-# one thing though
-render at 2K or higher
-small text still goes blurry at _1K_
----
-photo: studio-kitchen-coffee-set.jpg
-darken: 0
-it's not going to replace a proper shoot
-you can just test 10 statics
-_before_ you book one
+and i'd still check every label
+before it goes live,
+it does get stuff _wrong_ sometimes
 ---
 photo: studio-kitchen-coffee-set.jpg
 bw: yes
-want more AI stuff like this for your ads?
+want more tips like this?
 ## drop me a follow

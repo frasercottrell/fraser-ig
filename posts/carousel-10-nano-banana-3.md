@@ -16,27 +16,30 @@ Example images: Fraser's Smooche shots (sent 2026-12-13), shown near full slide 
 `ad-smooche-in-hand.jpg`, `ad-smooche-lineup.jpg`, `ad-smooche-sky.jpg`. A 4th (single bottle close-up) was left
 out because the logo on it is upside down compared with the other three.
 
-1. your next 10 static ads probably don't need a product shoot
-2. [IMAGE: in-hand] this isn't from a shoot. it's Nano Banana 3
-3. [IMAGE: line-up of 4] it stays your product. same label, same shape
-4. [IMAGE: sky] lifestyle shots, in-hand shots, before you've booked a studio
-5. Google dropped it last week / everyone's talking about the layers and the 8K...
-6. that's not the bit that matters for your ads / it's the fine detail
-7. AI product shots used to give themselves away / the label went to mush / now the text comes out crisp
-8. one thing though / render at 2K or higher / small text still goes blurry at 1K
-9. it's not going to replace a proper shoot / you can just test 10 statics before you book one
-10. want more AI stuff like this for your ads? / drop me a follow
+1. you probably don't need a product shoot for your next static ads
+2. Nano Banana 3 came out last week and it's actually really good at product shots now
+3. [IMAGE: in-hand] like this is all AI
+4. the big thing is the fine detail. it used to mess up the text on your packaging and now it mostly gets it right
+5. [IMAGE: line-up of 4] zoom in on the small text on these
+6. so you can give it 1 photo of your product and get a load of different shots for your statics
+7. [IMAGE: sky] you'd normally need a shoot for something like this
+8. make sure you render at 2K or higher, the small text still goes a bit blurry at 1K
+9. and i'd still check every label before it goes live, it does get stuff wrong sometimes
+10. want more tips like this? / drop me a follow
 
-Order changed 2026-12-13 (Fraser: "get to the examples faster"): images moved up to slides 2-4.
+v3 copy, 2026-12-13. Fraser's notes on v2: examples-first was weaker (he liked some info up front), and the copy
+"sounds like AI". Cut: the "everyone's talking about X... that's not the bit that matters" ramp, the "same label,
+same shape" parallel, the "it's not going to replace a shoot, you can just..." contrast. Now one plain running
+thought per slide, info on slide 2, first example on slide 3, text and examples alternating.
 
 ## Caption
 
-Your next 10 static ads probably don't need a product shoot.
+You probably don't need a product shoot for your next static ads.
 
-Swipe all 10 slides before you book another studio day.
+Swipe all 10 slides before you book your next studio day.
 
-Nano Banana 3 came out last week and most of the noise is about the big new features. The bit that matters if you run ads is much smaller than that. If you tried AI product shots before and binned them, it's probably worth another go. Still check every label before anything goes live, it does get stuff wrong.
+If you tried AI product shots before and they looked rubbish, it's probably worth another go now. The 3 examples in here are all AI.
 
-What product would you try it on first? Tell me in the comments, and follow for more AI stuff like this.
+What product would you try it on first? Let me know in the comments.
 
-Save this one for the next time you need 10 new statics and there's no shoot booked.
+Save this for the next time you need new statics and there's no shoot booked.
